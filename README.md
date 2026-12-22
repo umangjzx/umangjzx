@@ -21,7 +21,7 @@
 
 AI/ML developer and full-stack engineer from Coimbatore, India. **M.Sc. Decision & Computing Sciences**, Coimbatore Institute of Technology (CGPA 8.2). I build production-shaped systems end to end, with a bias toward things that are **auditable, human-supervised, and actually shippable**.
 
-- 🔭 **Now:** agentic AI with human-in-the-loop control (SOC analyst agents, supply-chain copilots) and GenAI document intelligence for the Ministry of Coal (Smart India Hackathon 2026)
+- 🔭 **Now:** agentic AI with human-in-the-loop control (SOC analyst agents, supply-chain copilots) and GenAI document intelligence for the Ministry of Coal
 - 🌱 **Going deep on:** multi-agent orchestration, retrieval-augmented generation, on-prem LLM deployment
 - 💬 **Ask me about:** FastAPI + pgvector, Ollama pipelines, LLM tool calling, ML explainability (SHAP), Power BI
 - ⚡ **Off-screen:** football
@@ -32,7 +32,7 @@ AI/ML developer and full-stack engineer from Coimbatore, India. **M.Sc. Decision
 |---|---|---|
 | **[🛡️ Sentinel SOC](https://github.com/umangjzx/sentinel-soc)** | Multi-agent AI SOC analyst: every claim carries a verified citation, prompt-injection is defended against, and response actions need human approval. | Python · multi-agent LLMs |
 | **[📦 Supply-Chain Copilot](https://github.com/umangjzx/supply-chain-copilot)** | Agentic AI on a Databricks lakehouse: LLM tool calling, text-to-SQL, demand forecasting, contract RAG and human-approved purchase orders. | Databricks · DuckDB · MLflow · Streamlit · OpenAI |
-| **[🪨 CoalMind AI](https://github.com/umangjzx/CoalMind)** | Document intelligence for Coal India: cited facts from decades of mining PDFs, confidence scoring, hash-chained audit trail, RAG Q&A that refuses to guess. *SIH 2026.* | FastAPI · React · pgvector · Ollama · Tesseract |
+| **[🪨 CoalMind AI](https://github.com/umangjzx/CoalMind)** | Document intelligence for Coal India: cited facts from decades of mining PDFs, confidence scoring, hash-chained audit trail, RAG Q&A that refuses to guess. | FastAPI · React · pgvector · Ollama · Tesseract |
 | **[📈 MW StockMarket Analytics](https://github.com/umangjzx/stockmarket-intelligence)** | Discovers, transcribes and analyses YouTube market commentary, pairs it with live quotes, filings and technicals, plus a RAG chat assistant. | FastAPI · Next.js · pgvector · Celery · Groq Whisper |
 | **[🌾 AgriLens](https://github.com/umangjzx/Agrilens)** | CNN plant-disease detection, crop/soil/irrigation engines, weather and market prices, LLM chatbot with demo-mode fallback. | React · Node/Express · MongoDB · CNN |
 | **[🎯 PrepVise](https://github.com/umangjzx/PrepVise)** | Interview prep with a 53k-question bank, adaptive mock sessions, Leitner spaced repetition and percentile analytics. | React · Node/Express · MongoDB · JWT |
