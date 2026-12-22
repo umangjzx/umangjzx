@@ -37,6 +37,19 @@ AI/ML developer and full-stack engineer from Coimbatore, India. **M.Sc. Decision
 | **[🌾 AgriLens](https://github.com/umangjzx/Agrilens)** | CNN plant-disease detection, crop/soil/irrigation engines, weather and market prices, LLM chatbot with demo-mode fallback. | React · Node/Express · MongoDB · CNN |
 | **[🎯 PrepVise](https://github.com/umangjzx/PrepVise)** | Interview prep with a 53k-question bank, adaptive mock sessions, Leitner spaced repetition and percentile analytics. | React · Node/Express · MongoDB · JWT |
 
+## 🧪 Recent builds: measured, with the caveats stated
+
+Each of these reports results against a baseline or a held-out split, and says where it falls short.
+
+| Project | What it shows | Result |
+|---|---|---|
+| **[🚁 SkySweep](https://github.com/umangjzx/SkySweep)** | Search-and-rescue drone sim (PyBullet + PPO). Evaluated against stationary, random and lawnmower-sweep baselines. | A plain sweep finds ~96% of victims; the trained policy ~43%, below a random walk. The README explains why (misaligned reward). |
+| **[✋ HandsFree](https://github.com/umangjzx/HandsFree)** | Gesture and voice desktop control (MediaPipe, FastAPI). Time-blocked cross-validation instead of a leaky random split. | ~92% held-out accuracy; a shifted hand drops the original model to 40% and the retrained one stays at 92%. |
+| **[🎙️ InterviewIQ](https://github.com/umangjzx/InterviewIQ)** | AI interview platform (Django REST + React). LLM and upload keys moved off the browser behind a rate-limited proxy; ownership checks on every view. | 26 tests; a bundle scan finds none of the secrets. |
+| **[🔁 MLOps Model Lifecycle](https://github.com/umangjzx/mlops-model-lifecycle)** | MLflow registry, promotion gate, PSI + KS drift detection and a retrain loop. | Simulated scanner swap: accuracy 93% → 58%, retrain restores 91%. AUC stayed 0.989, so only the threshold broke. |
+| **[📚 RAG Evaluation Harness](https://github.com/umangjzx/rag-eval-harness)** | Retrieval and refusal measured on a dev/test split of 70 questions. | Right chunk in top 5 for 82%; every quote is verbatim; 60% of unanswerable test questions refused. |
+| **[🗣️ MigrantVoice](https://github.com/umangjzx/migrantvoice)** | Multilingual helpline triage with a zero-shot router and human hand-off. | Supervised model: 98% on the provided split but 17% on unseen templates; zero-shot router 72%. |
+
 <details>
 <summary><b>More projects</b></summary>
 
@@ -45,7 +58,7 @@ AI/ML developer and full-stack engineer from Coimbatore, India. **M.Sc. Decision
 - **[🧠 PEWS](https://github.com/umangjzx/Procrastination-Early-Warning-System-PEWS-)**: Chrome extension + FastAPI backend; a PyTorch LSTM scores distraction risk offline.
 - **[🚔 Indian Crime Data Analytics](https://github.com/umangjzx/Indian-Crime-Data-Analytics-ML-Platform)**: Streamlit dashboard with EDA, prediction and clustering across Indian states.
 - **[▶️ YouTube MCP Server](https://github.com/umangjzx/Video-Summarizer-Youtube)**: remote Model Context Protocol server bridging the YouTube Data API to Claude.
-- **[✋ Sign Language Translator](https://github.com/umangjzx/real-time-sign-language-translator)**: OpenCV + TensorFlow gesture recognition.
+- **[✋ Sign Language Translator](https://github.com/umangjzx/real-time-sign-language-translator)**: MediaPipe landmark MLP, 95% on 1,275 held-out letter images (single hand, one letter at a time).
 - **[🤖 Agentic AI tasks](https://github.com/umangjzx/agentic-ai-tasks)**: workflows from scratch and a human-in-the-loop agent.
 
 </details>
@@ -53,9 +66,9 @@ AI/ML developer and full-stack engineer from Coimbatore, India. **M.Sc. Decision
 ## 🛠️ Tech Stack
 
 **Languages**: Python · JavaScript · TypeScript · R · C · SQL · Bash
-**AI / ML**: PyTorch · TensorFlow · scikit-learn · XGBoost · OpenCV · SHAP · spaCy
+**AI / ML**: PyTorch · TensorFlow · scikit-learn · XGBoost · OpenCV · MediaPipe · Stable-Baselines3 · SHAP · spaCy
 **GenAI / Agents**: multi-agent systems · RAG · tool calling · Ollama · Groq · OpenAI · pgvector · MCP · MLflow
-**Web**: FastAPI · Flask · Next.js · React · Node/Express · Tailwind
+**Web**: FastAPI · Django REST · Flask · Next.js · React · Node/Express · Tailwind
 **Data & Cloud**: PostgreSQL · MongoDB · Redis · DuckDB · Databricks · Celery · Docker · Firebase · GCP
 **Viz & BI**: Power BI · Plotly · Streamlit
 
