@@ -43,7 +43,7 @@ Each of these reports results against a baseline or a held-out split, and says w
 
 | Project | What it shows | Result |
 |---|---|---|
-| **[🚁 SkySweep](https://github.com/umangjzx/SkySweep)** | Search-and-rescue drone sim (PyBullet + PPO). Evaluated against stationary, random and lawnmower-sweep baselines. | A plain sweep finds ~96% of victims; the trained policy ~43%, below a random walk. The README explains why (misaligned reward). |
+| **[🚁 SkySweep](https://github.com/umangjzx/SkySweep)** | Search-and-rescue drone sim (PyBullet + PPO). Evaluated against stationary, random and lawnmower-sweep baselines. | Across the arena a plain sweep finds 50% of victims; the policy retrained with a corrected reward 26% (up from 6%). It still flies out of the arena. |
 | **[✋ HandsFree](https://github.com/umangjzx/HandsFree)** | Gesture and voice desktop control (MediaPipe, FastAPI). Time-blocked cross-validation instead of a leaky random split. | ~92% held-out accuracy; a shifted hand drops the original model to 40% and the retrained one stays at 92%. |
 | **[🎙️ InterviewIQ](https://github.com/umangjzx/InterviewIQ)** | AI interview platform (Django REST + React). LLM and upload keys moved off the browser behind a rate-limited proxy; ownership checks on every view. | 26 tests; a bundle scan finds none of the secrets. |
 | **[🔁 MLOps Model Lifecycle](https://github.com/umangjzx/mlops-model-lifecycle)** | MLflow registry, promotion gate, PSI + KS drift detection and a retrain loop. | Simulated scanner swap: accuracy 93% → 58%, retrain restores 91%. AUC stayed 0.989, so only the threshold broke. |
